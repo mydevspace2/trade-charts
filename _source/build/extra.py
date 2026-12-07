@@ -353,3 +353,8 @@ def _run1122():
 
 for _k, _v in _run1122().items():
     EXTRA[_k] = EXTRA.get(_k, '') + _v
+
+# Search Console query pass 2026-12-07 (seo1207.py): link blocks to the new pages and indexing-fix links
+from seo1207 import extras as _x1207, hub_extras as _h1207
+for _k, _v in list(_x1207().items()) + list(_h1207().items()):
+    EXTRA[_k] = EXTRA.get(_k, '') + _v

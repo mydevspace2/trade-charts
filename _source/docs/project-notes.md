@@ -98,3 +98,10 @@
 
 ## Run 2026-11-28
 - Post #35 live: wire-size-for-90-amp-breaker (build/posts14.py). 165 pages.
+
+## GSC query pass (2026-12-07) — build/seo1207.py
+- GSC 28 days (to 5 Dec): 2 clicks, 1.11K impressions, avg pos 44.9; Indexed 12 / Not indexed 2 (Crawled - currently not indexed: /water-heater-age/, /natural-gas-pipe-sizing-chart/); sitemap still "Couldn't fetch". Raw data: work/seo-audit/gsc-queries-2026-12-07.md.
+- New mechanism in core.page(): `seo1207.SEO_DESCS` (meta description override) and `seo1207.EXTRA_FAQ` (extra FAQ items appended to the page FAQ + FAQPage JSON-LD). EXTRA blocks now also inject on pages without </article> (home).
+- Title/meta/FAQ updates for queries Google already shows: wire-ampacity-chart ("ampacity table", "NEC 310.16" + section on 310.16 naming), r407a/r410a/r438a/r448a PT charts ("407a pt chart" etc.), subcooling-calculator, voltage-drop-calculator (120/240V), box-fill-calculator ("box fill chart").
+- New pages (all values computed from existing verified data): /voltage-drop-chart/ (voltage drop chart / calculation table), /aluminum-wire-ampacity-chart/, /wire-size-chart/ (hub for the wire-size-for-N-amp posts — do NOT add more N-amp posts; extend this hub instead), /r410a-standing-pressure-chart/ ("standing pressure for r410a", "410a pressures on a 70 degree day"), /r410a-superheat-chart/ ("superheat chart 410a", "410a superheat").
+- Indexing fix: home "Popular quick charts" block links the new pages + natural-gas-pipe-sizing-chart + water-heater-age; brand-link block on /water-heater-age/; extra links to natural-gas chart from gas hub and 2 gas posts.

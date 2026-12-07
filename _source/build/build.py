@@ -110,6 +110,8 @@ def main():
     pages_misc.gas_pages()
     pages_misc.age_pages()
     pages_misc.welding_pages()
+    import seo1207
+    seo1207.seo_pages()
     pages_site.site_pages()
     finish()
     sec = {}

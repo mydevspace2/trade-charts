@@ -176,8 +176,20 @@ def csp_hash(text):
 
 def page(path, title, desc, body, crumbs=None, section=None, schema=(), og_type='website', extra_head='', noindex=False, hero='', reviewed=None):
     """Write one HTML page. crumbs: list of (name, path) excluding Home. hero: optional full-width band shown at the top of <main> (home page)."""
+    from seo1207 import SEO_DESCS, EXTRA_FAQ
+    desc = SEO_DESCS.get(path, desc)
     assert len(desc) <= 160, (path, len(desc))
     title = SEO_TITLES.get(path, title)
+    xf = EXTRA_FAQ.get(path)
+    if xf and '<section class="faq"' in body:
+        i = body.index('<section class="faq"'); j = body.index('</section>', i)
+        body = body[:j] + ''.join(f'<details><summary>{esc(q)}</summary><div class="ans">{a}</div></details>' for q, a in xf) + body[j:]
+        sch = []
+        for s_ in schema:
+            if isinstance(s_, dict) and s_.get('@type') == 'FAQPage':
+                s_ = dict(s_, mainEntity=list(s_['mainEntity']) + faq_ld(xf)['mainEntity'])
+            sch.append(s_)
+        schema = sch
     if len(title) > 60 and not noindex:
         LONG_TITLES.append((path, len(title)))
     reviewed = reviewed or UPDATED
@@ -185,7 +197,7 @@ def page(path, title, desc, body, crumbs=None, section=None, schema=(), og_type=
     from posts2 import related_html
     x = EXTRA.get(path, '') + related_html(path)
     if x:
-        body = body.replace('<section class="faq"', x + '<section class="faq"', 1) if '<section class="faq"' in body else body.replace('</article>', x + '</article>', 1)
+        body = body.replace('<section class="faq"', x + '<section class="faq"', 1) if '<section class="faq"' in body else (body.replace('</article>', x + '</article>', 1) if '</article>' in body else body + '<section class="more">' + x + '</section>')
     crumbs = crumbs or []
     allc = [('Home', '/')] + crumbs
     schemas = list(schema)
