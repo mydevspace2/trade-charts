@@ -439,3 +439,16 @@ def new_bodies():
     d = _orig_nb14()
     d.update(_p14.bodies())
     return d
+
+import posts15 as _p15
+NEW_POSTS.extend(_p15.NEW_POSTS)
+FAQS.update(_p15.FAQS)
+for _k, _v in _p15.RELATED_GUIDES.items():
+    RELATED_GUIDES.setdefault(_k, []).extend(_v)
+_orig_nb15 = new_bodies
+
+
+def new_bodies():
+    d = _orig_nb15()
+    d.update(_p15.bodies())
+    return d
