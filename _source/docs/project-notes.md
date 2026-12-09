@@ -105,3 +105,6 @@
 - Title/meta/FAQ updates for queries Google already shows: wire-ampacity-chart ("ampacity table", "NEC 310.16" + section on 310.16 naming), r407a/r410a/r438a/r448a PT charts ("407a pt chart" etc.), subcooling-calculator, voltage-drop-calculator (120/240V), box-fill-calculator ("box fill chart").
 - New pages (all values computed from existing verified data): /voltage-drop-chart/ (voltage drop chart / calculation table), /aluminum-wire-ampacity-chart/, /wire-size-chart/ (hub for the wire-size-for-N-amp posts — do NOT add more N-amp posts; extend this hub instead), /r410a-standing-pressure-chart/ ("standing pressure for r410a", "410a pressures on a 70 degree day"), /r410a-superheat-chart/ ("superheat chart 410a", "410a superheat").
 - Indexing fix: home "Popular quick charts" block links the new pages + natural-gas-pipe-sizing-chart + water-heater-age; brand-link block on /water-heater-age/; extra links to natural-gas chart from gas hub and 2 gas posts.
+
+## Run 2026-12-08
+- Post #36 live: how-many-12-awg-wires-in-1-2-emt (build/posts15.py). 171 pages. Browser tests need apt libs + slices.
