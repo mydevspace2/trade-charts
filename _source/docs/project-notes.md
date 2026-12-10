@@ -108,3 +108,6 @@
 
 ## Run 2026-12-08
 - Post #36 live: how-many-12-awg-wires-in-1-2-emt (build/posts15.py). 171 pages. Browser tests need apt libs + slices.
+
+## Run 2026-12-09
+- Post #37 live: how-many-wires-in-1-inch-emt (build/posts16.py). 172 pages.
