@@ -111,3 +111,6 @@
 
 ## Run 2026-12-09
 - Post #37 live: how-many-wires-in-1-inch-emt (build/posts16.py). 172 pages.
+
+## Run 2026-12-10
+- Post #38 live: how-many-wires-in-1-1-4-inch-emt (build/posts17.py). 173 pages, 171 sitemap URLs. Live checks 200, IndexNow sent.
