@@ -114,3 +114,9 @@
 
 ## Run 2026-12-10
 - Post #38 live: how-many-wires-in-1-1-4-inch-emt (build/posts17.py). 173 pages, 171 sitemap URLs. Live checks 200, IndexNow sent.
+
+## Run 2026-12-11
+- Post #39 live: how-many-wires-in-1-1-2-inch-emt (build/posts18.py). 174 pages, 172 sitemap URLs. Live checks 200, IndexNow sent.
+
+## Run 2026-12-12
+- Post #40 live: how-many-wires-in-2-inch-emt (build/posts19.py). 175 pages, 173 sitemap URLs.
