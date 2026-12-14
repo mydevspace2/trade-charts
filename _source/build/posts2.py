@@ -517,3 +517,15 @@ def new_bodies():
     d = _orig_nb20()
     d.update(_p20.bodies())
     return d
+import posts21 as _p21
+NEW_POSTS.extend(_p21.NEW_POSTS)
+FAQS.update(_p21.FAQS)
+for _k, _v in _p21.RELATED_GUIDES.items():
+    RELATED_GUIDES.setdefault(_k, []).extend(_v)
+_orig_nb21 = new_bodies
+
+
+def new_bodies():
+    d = _orig_nb21()
+    d.update(_p21.bodies())
+    return d

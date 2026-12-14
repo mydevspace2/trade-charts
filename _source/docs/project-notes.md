@@ -120,3 +120,6 @@
 
 ## Run 2026-12-12
 - Post #40 live: how-many-wires-in-2-inch-emt (build/posts19.py). 175 pages, 173 sitemap URLs.
+
+## Run 2026-12-13
+- Post #41 live: how-many-wires-in-2-1-2-inch-emt (build/posts20.py). 176 pages. No 2-1/2 size page exists (size pages stop at 2 in); post links to EMT chart.
