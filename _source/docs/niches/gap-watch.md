@@ -40,3 +40,13 @@ per-tract investor data turns out unserved).
 | 3 | AU Medicare EMSN cap lookup (27 MBS items) | 1 Jan 2027 | tiny audience, official MBS page | 2 |
 | 4 | CA ADMT / US state AI-law deadline trackers | 1 Jan 2027 | siliconainews.com, wheresthe.ai, lawsignals.com | 2 |
 | 5 | ANZSCO→OSCA (re-check) | Home Affairs still ANZSCO as of Oct 2026 ([WIDEN](https://www.widen.com.au/osca-replaces-anzsco-what-it-means-for-your-visa-occupation)); racc.net.au has ANZSCO SOL search | unchanged | 3 |
+
+---
+
+## 2026-12-14 — nothing scored 7+, no email (light run)
+
+| # | Idea | Trigger | Competitors | Score |
+|---|---|---|---|---|
+| 1 | EU CN 2027 customs-code old→new converter | Reg. (EU) 2026/2163, applies 1 Jan 2027 ([EC](https://taxation-customs.ec.europa.eu/news/commission-publishes-2027-version-combined-nomenclature-2026-10-30_en)) | freightparse.com/cn-2027 already live, official transposition XLSX tables from every national statistics office; only 35 new codes | 3 |
+| 2 | EU packaging EPR deadline calendar (DE LUCID 31 Dec, FR Citeo, UK pEPR) | Dec 2026–Apr 2027 | regsurance.com EPR calendar, Shopify-community tools | 3 |
+| 3 | Reddit "is there a tool" scan (Dec 2026) | threads: AU Amex points transfer comparison (seats.aero, paid) | niche, unmeasured, needs live data | 2 |

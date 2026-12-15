@@ -35,3 +35,4 @@
 - wire-size-for-80-amp-breaker ✔ live 2026-11-27 (posts13.py)
 - how-many-wires-in-2-inch-emt ✔ live 2026-12-12 (posts19.py)
 - how-many-wires-in-2-1-2-inch-emt ✔ live 2026-12-13 (posts20.py)
+- how-many-wires-in-pvc-conduit ✔ live 2026-12-15 (posts22.py)

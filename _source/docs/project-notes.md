@@ -123,3 +123,9 @@
 
 ## Run 2026-12-13
 - Post #41 live: how-many-wires-in-2-1-2-inch-emt (build/posts20.py). 176 pages. No 2-1/2 size page exists (size pages stop at 2 in); post links to EMT chart.
+
+## Run 2026-12-14
+- Post #42 live: how-many-wires-in-3-inch-emt (build/posts21.py). 177 pages. GSC (28d to 12 Dec): 4 clicks, 2.08K impressions, CTR 0.2%, pos 40.7; 18 indexed / 6 not indexed (Crawled - not indexed); sitemap "Couldn't fetch". Bing: sitemap Success 148 URLs, 47 indexed, 0 errors.
+
+## Run 2026-12-15
+- Post #43 live: how-many-wires-in-pvc-conduit (build/posts22.py, autocomplete "how many wires in pvc conduit"). 178 pages.
