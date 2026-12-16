@@ -129,3 +129,6 @@
 
 ## Run 2026-12-15
 - Post #43 live: how-many-wires-in-pvc-conduit (build/posts22.py, autocomplete "how many wires in pvc conduit"). 178 pages.
+
+## Run 2026-12-16
+- Post #44 live: how-many-wires-in-rigid-conduit (build/posts23.py, RMC from Table 4 data). 179 pages. Tests passed (browser in slices).
