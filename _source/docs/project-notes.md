@@ -132,3 +132,9 @@
 
 ## Run 2026-12-16
 - Post #44 live: how-many-wires-in-rigid-conduit (build/posts23.py, RMC from Table 4 data). 179 pages. Tests passed (browser in slices).
+
+## Run 2026-12-17
+- Post #45 live: how-many-wires-in-flex-conduit (build/posts24.py, FMC Table 4). 180 pages. Browser tests need apt libs; slices 0:60,60:120,120:200 + TC_NOPAGES=1.
+
+## Run 2026-12-18
+- Post #46 live: how-many-wires-in-liquid-tight-conduit (build/posts25.py, LFMC Table 4, source NEC Table 4 PDF fetched). 181 pages. Browser libs need apt install again each run.
