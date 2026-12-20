@@ -37,3 +37,4 @@
 - how-many-wires-in-2-1-2-inch-emt ✔ live 2026-12-13 (posts20.py)
 - how-many-wires-in-pvc-conduit ✔ live 2026-12-15 (posts22.py)
 - how-many-wires-in-liquid-tight-conduit ✔ live 2026-12-18 (posts25.py)
+- r134a-pressure-chart-high-side-low-side ✔ live 2026-12-20 (posts27.py)

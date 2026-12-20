@@ -138,3 +138,9 @@
 
 ## Run 2026-12-18
 - Post #46 live: how-many-wires-in-liquid-tight-conduit (build/posts25.py, LFMC Table 4, source NEC Table 4 PDF fetched). 181 pages. Browser libs need apt install again each run.
+
+## Run 2026-12-19
+- Post #47 live: r22-pressure-chart-low-side-high-side (build/posts26.py, autocomplete "r22 pt chart low side"). 182 pages. Tests passed, live 200, IndexNow sent.
+
+## Run 2026-12-20
+- Post #48 live: r134a-pressure-chart-high-side-low-side (build/posts27.py, autocomplete "r134a pressure chart high and low side"). 183 pages.
