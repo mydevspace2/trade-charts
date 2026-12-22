@@ -50,3 +50,16 @@ per-tract investor data turns out unserved).
 | 1 | EU CN 2027 customs-code old→new converter | Reg. (EU) 2026/2163, applies 1 Jan 2027 ([EC](https://taxation-customs.ec.europa.eu/news/commission-publishes-2027-version-combined-nomenclature-2026-10-30_en)) | freightparse.com/cn-2027 already live, official transposition XLSX tables from every national statistics office; only 35 new codes | 3 |
 | 2 | EU packaging EPR deadline calendar (DE LUCID 31 Dec, FR Citeo, UK pEPR) | Dec 2026–Apr 2027 | regsurance.com EPR calendar, Shopify-community tools | 3 |
 | 3 | Reddit "is there a tool" scan (Dec 2026) | threads: AU Amex points transfer comparison (seats.aero, paid) | niche, unmeasured, needs live data | 2 |
+
+---
+
+## 2026-12-21 — nothing scored 7+, no email (light run)
+
+| # | Idea | Trigger | Competitors | Score |
+|---|---|---|---|---|
+| 1 | H-1B/PERM new prevailing-wage level checker | DOL rule 91 FR 82032, effective 9 Feb 2027 ([FR](https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals)) | getcareerscore, h1bwagelevels.com, greencarddata.com, prevailingwagemap.com, sponsorstats, tiered.app, stuvisas, permtracker (10+ within 10 days) | 1.5 |
+| 2 | US 2027 tax-number / bracket tables | IRS Rev. Proc. 2026-35 | moneydeadlines, digitalwealthsource, calculwealth, opentaxcalculator, etc. | 1.5 |
+| 3 | CA SaaS sales tax (SB 122) / local rate changes 1 Jan & 1 Apr 2027 | [Jupid](https://jupid.com/blog/california-sales-tax-increase-2027) | CDTFA official + blog swarm; compliance-API territory | 2.5 |
+| 4 | AU ASIC super calculator instrument sunset 1 Jul 2027 | [item](https://retirementplanningplus.com/news/2027-07-01-au-asic-super-calculator-instrument-due-to-end-1-july-2027/) | no consumer demand | 2 |
+| 5 | MX Banxico CAT rule (Nov 2027), PL PIT scale (veto pending) | far off / unresolved | n/a | 2 |
+Pattern: every fresh US/UK trigger had 5-10 tool sites within days; many new "free calculator + dataset" sites are AI-built swarms.

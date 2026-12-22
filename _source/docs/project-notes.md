@@ -144,3 +144,6 @@
 
 ## Run 2026-12-20
 - Post #48 live: r134a-pressure-chart-high-side-low-side (build/posts27.py, autocomplete "r134a pressure chart high and low side"). 183 pages.
+
+## Run 2026-12-21
+- Post #49 live: r410a-pressure-chart-high-side-low-side (build/posts28.py). 184 pages. Tests passed, IndexNow 200. GSC (28d to 19 Dec): 7 clicks, 3.87K impr, CTR 0.2%, pos 33; 33 indexed / 3 not indexed; sitemap "Couldn't fetch". Bing: sitemap Success 148 URLs, 68 indexed, 0 errors.
