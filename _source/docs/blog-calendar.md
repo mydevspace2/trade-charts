@@ -38,3 +38,4 @@
 - how-many-wires-in-pvc-conduit ✔ live 2026-12-15 (posts22.py)
 - how-many-wires-in-liquid-tight-conduit ✔ live 2026-12-18 (posts25.py)
 - r134a-pressure-chart-high-side-low-side ✔ live 2026-12-20 (posts27.py)
+- r404a-pressure-chart-high-side-low-side ✔ live 2026-12-22 (posts29.py)

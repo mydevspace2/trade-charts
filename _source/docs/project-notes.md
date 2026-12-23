@@ -147,3 +147,6 @@
 
 ## Run 2026-12-21
 - Post #49 live: r410a-pressure-chart-high-side-low-side (build/posts28.py). 184 pages. Tests passed, IndexNow 200. GSC (28d to 19 Dec): 7 clicks, 3.87K impr, CTR 0.2%, pos 33; 33 indexed / 3 not indexed; sitemap "Couldn't fetch". Bing: sitemap Success 148 URLs, 68 indexed, 0 errors.
+
+## Run 2026-12-22
+- Post #50 live: r404a-pressure-chart-high-side-low-side (build/posts29.py). 185 pages. Tests passed (browser in slices, apt libs reinstalled), IndexNow sent.
